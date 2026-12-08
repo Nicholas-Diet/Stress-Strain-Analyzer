@@ -28,4 +28,12 @@ I would like to implement a process for the program to find the modulus region o
 I would also like to be able to take in more data to compare different materials. 
 
 ## Data
-Hartloper, Ozden, de Castro e Sousa & Lignos, Zenodo, DOI 10.5281/zenodo.6965147 (CC BY 4.0).
+## Data
+
+Test data from:
+
+Hartloper, A. R., Ozden, S., de Castro e Sousa, A., & Lignos, D. G. (2022). *Database of Uniaxial Cyclic and Tensile Coupon Tests for Structural Metallic Materials* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.6965147 (CC BY 4.0)
+
+The A500 test in this database comes from:
+
+Suzuki, Y., & Lignos, D. G. (2021). Experimental Evaluation of Steel Columns under Seismic Hazard-Consistent Collapse Loading Protocols. *Journal of Structural Engineering*, 147(4), 04021020. https://doi.org/10.1061/(ASCE)ST.1943-541X.0002963
